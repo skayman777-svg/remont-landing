@@ -1,0 +1,149 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Зерно &amp; Огонь — обжарочная мастерская</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--bg:#17110d;--surface:#221913;--text:#f5ece2;--muted:#b4a291;--accent:#e0a15a;--on:#17110d;--dark:#0f0b08;--fh:'Playfair Display';--fb:'Manrope';--hw:700;--r:12px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--fb),system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1280px;margin:0 auto;padding:0 48px}
+h1,h2,h3,.logo{font-family:var(--fh),serif;font-weight:var(--hw);letter-spacing:-.02em;line-height:1.05}
+.up h1,.up h2,.up .logo{text-transform:uppercase;letter-spacing:-.01em}
+h2{font-size:clamp(34px,4vw,56px);margin-bottom:18px}
+h3{font-size:22px;line-height:1.2;margin-bottom:8px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:22px}
+.eyebrow:before{content:"";width:28px;height:2px;background:currentColor}
+.muted{color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:18px 30px;border-radius:var(--r);font-weight:600;font-size:16px;background:var(--accent);color:var(--on);transition:.2s}
+.btn:after{content:"→"}
+.btn.ghost{background:transparent;border:1.5px solid currentColor;color:inherit}
+.btn.ghost:after{content:none}
+section{padding:120px 0}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:56px}
+.head p{max-width:420px}
+/* header */
+header{position:absolute;inset:0 0 auto 0;z-index:5;padding:26px 0}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:30px}
+.logo{font-size:26px}
+nav{display:flex;gap:34px;font-size:15px;font-weight:500;opacity:.9}
+.hphone{display:flex;align-items:center;gap:18px;font-size:15px;font-weight:600}
+.hphone .btn{padding:12px 20px;font-size:14px}
+.hphone .btn:after{content:none}
+.split header{position:relative;color:var(--text)}
+.overlay header{color:#fff}
+/* hero overlay */
+.hero{position:relative;color:#fff;min-height:860px;display:flex;align-items:flex-end;overflow:hidden}
+.hero>.bg{position:absolute;inset:0}
+.hero>.bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.78) 0%,rgba(0,0,0,.45) 50%,rgba(0,0,0,.15) 100%),linear-gradient(0deg,rgba(0,0,0,.55),transparent 45%)}
+.hero .wrap{position:relative;width:100%;padding-bottom:56px}
+.hero h1{font-size:clamp(52px,6.4vw,96px);max-width:900px;margin-bottom:26px}
+.hero .lead{font-size:20px;max-width:600px;opacity:.88;margin-bottom:40px}
+.hero .eyebrow{color:#fff}
+.hero .btns{display:flex;gap:14px;margin-bottom:80px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;border-top:1px solid rgba(255,255,255,.25);padding-top:30px;max-width:820px}
+.stats b{display:block;font-family:var(--fh);font-size:38px;font-weight:var(--hw);line-height:1.1}
+.stats span{font-size:14px;opacity:.75}
+.glass{position:absolute;right:48px;bottom:64px;background:rgba(255,255,255,.14);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.28);border-radius:20px;padding:22px 26px;min-width:290px}
+.glass small{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;opacity:.7;margin-bottom:6px}
+.glass b{font-size:18px;font-weight:600}
+/* hero split */
+.hsplit{padding:30px 0 100px}
+.hsplit .grid{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:center}
+.hsplit h1{font-size:clamp(48px,5.4vw,82px);margin-bottom:26px}
+.hsplit .lead{font-size:19px;color:var(--muted);max-width:540px;margin-bottom:40px}
+.hsplit .btns{display:flex;gap:14px;margin-bottom:60px}
+.hsplit .stats{border-color:color-mix(in srgb,var(--text) 15%,transparent)}
+.hsplit .stats span{color:var(--muted);opacity:1}
+.hsplit .pic{position:relative;height:720px;border-radius:calc(var(--r)*2.2);overflow:hidden}
+.hsplit .card{position:absolute;left:-40px;bottom:48px;background:var(--surface);border-radius:20px;padding:22px 26px;box-shadow:0 30px 60px -20px rgba(0,0,0,.25);min-width:280px}
+.hsplit .picwrap{position:relative}
+.hsplit .card small{display:block;color:var(--muted);font-size:13px;margin-bottom:4px}
+.hsplit .card b{font-size:18px}
+/* features */
+.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:40px}
+.feat div{border-top:2px solid var(--text);padding-top:26px}
+.feat i{font-style:normal;font-family:var(--fh);color:var(--accent);font-size:15px;font-weight:700;display:block;margin-bottom:28px}
+.feat p{color:var(--muted);font-size:16px}
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.cards.c4{grid-template-columns:repeat(2,1fr)}
+.card2 .im{aspect-ratio:4/3;border-radius:calc(var(--r)*1.4);overflow:hidden;margin-bottom:22px}
+.cards.c4 .card2 .im{aspect-ratio:16/10}
+.card2 .im img{transition:transform .6s}
+.card2 .row{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.card2 p{color:var(--muted);font-size:16px}
+.chip{flex:none;font-weight:700;font-size:15px;padding:8px 14px;border-radius:999px;background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent);white-space:nowrap}
+.alt{background:var(--surface)}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.about .im{height:640px;border-radius:calc(var(--r)*2);overflow:hidden}
+.about p.lead{font-size:19px;color:var(--muted);margin-bottom:44px}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.nums b{display:block;font-family:var(--fh);font-weight:var(--hw);font-size:42px;line-height:1.1;color:var(--accent)}
+.nums span{font-size:14px;color:var(--muted)}
+/* steps */
+.dark{background:var(--dark);color:#fff}
+.dark .muted{color:rgba(255,255,255,.6)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid rgba(255,255,255,.18)}
+.steps div{padding:36px 30px 0 0;border-right:1px solid rgba(255,255,255,.12);margin-right:30px}
+.steps div:last-child{border:none;margin:0}
+.steps i{font-style:normal;font-family:var(--fh);font-size:64px;font-weight:var(--hw);color:var(--accent);display:block;line-height:1;margin-bottom:34px}
+.steps p{color:rgba(255,255,255,.65);font-size:16px}
+/* gallery */
+.gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:300px 300px;gap:20px}
+.gal div{border-radius:calc(var(--r)*1.4);overflow:hidden}
+.gal div:first-child{grid-row:span 2}
+.gal div:nth-child(4){grid-column:span 2}
+/* reviews */
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.rev{background:var(--surface);border-radius:calc(var(--r)*1.4);padding:36px;display:flex;flex-direction:column;justify-content:space-between;min-height:300px;border:1px solid color-mix(in srgb,var(--text) 8%,transparent)}
+.rev .st{color:var(--accent);letter-spacing:3px;margin-bottom:18px}
+.rev q{font-size:18px;line-height:1.55;quotes:none;display:block;margin-bottom:30px}
+.rev b{display:block}
+.rev span{font-size:14px;color:var(--muted)}
+/* faq */
+.faq{display:grid;grid-template-columns:1fr 1.4fr;gap:80px}
+.q{border-top:1px solid color-mix(in srgb,var(--text) 15%,transparent);padding:26px 0}
+.q:last-child{border-bottom:1px solid color-mix(in srgb,var(--text) 15%,transparent)}
+.q h3{display:flex;justify-content:space-between;font-family:var(--fb);font-weight:600;font-size:20px;letter-spacing:0;margin:0}
+.q h3:after{content:"+";color:var(--accent);font-size:26px;line-height:1}
+.q.open h3:after{content:"–"}
+.q p{color:var(--muted);margin-top:12px;display:none}
+.q.open p{display:block}
+/* cta */
+.cta{position:relative;color:#fff;padding:140px 0;overflow:hidden}
+.cta>.bg{position:absolute;inset:0}
+.cta>.bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.8),rgba(0,0,0,.35))}
+.cta .wrap{position:relative;display:grid;grid-template-columns:1.2fr 1fr;gap:80px;align-items:center}
+.cta h2{font-size:clamp(36px,4vw,58px)}
+.cta p{font-size:19px;opacity:.85;max-width:520px}
+form{background:var(--surface);color:var(--text);border-radius:calc(var(--r)*1.6);padding:40px;display:grid;gap:14px}
+form b{font-size:22px;font-family:var(--fh);font-weight:var(--hw);margin-bottom:6px}
+input{font:inherit;padding:18px 20px;border-radius:var(--r);border:1px solid color-mix(in srgb,var(--text) 15%,transparent);background:var(--bg);color:var(--text)}
+form .btn{justify-content:center;border:none;cursor:pointer;font:inherit;font-weight:600}
+form small{font-size:12px;color:var(--muted)}
+/* footer */
+footer{background:var(--dark);color:rgba(255,255,255,.7);padding:70px 0 40px;font-size:15px}
+footer .top{display:flex;justify-content:space-between;gap:40px;padding-bottom:50px;border-bottom:1px solid rgba(255,255,255,.12)}
+footer .logo{color:#fff;margin-bottom:12px}
+footer nav{flex-direction:column;gap:10px}
+footer .bot{display:flex;justify-content:space-between;padding-top:28px;font-size:13px;opacity:.6}
+</style></head>
+<body class="overlay">
+<div class="hero"><div class="bg"><img src="https://images.unsplash.com/photo-1773118360501-00f979fd9322?auto=format&fit=crop&q=80&w=2200" alt="" loading="eager"></div><header><div class="wrap"><div class="logo">Зерно &amp; Огонь</div><nav><a>Кофе</a><a>Подписка</a><a>Опт</a><a>О нас</a></nav><div class="hphone">+7 (900) 840-84-84<a class="btn">Выбрать</a></div></div></header>
+<div class="wrap"><div class="eyebrow">Обжарочная мастерская · specialty-кофе</div><h1>Кофе, который помнит свою ферму</h1><p class="lead">Покупаем зерно напрямую у фермеров Эфиопии, Колумбии и Бразилии и обжариваем небольшими партиями каждый вторник.</p>
+<div class="btns"><a class="btn">Выбрать кофе</a><a class="btn ghost">Для кофеен</a></div><div class="stats"><div><b>84+</b><span>баллов SCA</span></div><div><b>48 часов</b><span>от обжарки до вас</span></div><div><b>12</b><span>ферм-партнёров</span></div></div></div>
+<div class="glass"><small>Эфиопия Иргачефф</small><b>Жасмин, бергамот · 1 290 ₽</b></div></div>
+<section><div class="wrap"><div class="head"><h2>Почему наш кофе вкуснее</h2></div><div class="feat"><div><i>01</i><h3>Свежая обжарка</h3><p>Отправляем через 48 часов.</p></div><div><i>02</i><h3>Прямые закупки</h3><p>Знаем каждую ферму.</p></div><div><i>03</i><h3>Только specialty</h3><p>Оценка от 84 баллов.</p></div><div><i>04</i><h3>Помол под вас</h3><p>Турка, фильтр или эспрессо.</p></div></div></div></section>
+<section class="alt"><div class="wrap"><div class="head"><div><div class="eyebrow">Свежая обжарка этой недели</div><h2>Кофе</h2></div><a class="btn ghost">Смотреть все</a></div><div class="cards c4"><div class="card2"><div class="im"><img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&q=80&w=1000&h=750" alt="" loading="eager"></div><div class="row"><div><h3>Эфиопия Иргачефф</h3><p>Жасмин, бергамот, персик</p></div><span class="chip">1 290 ₽ / 250 г</span></div></div><div class="card2"><div class="im"><img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&q=80&w=1000&h=750" alt="" loading="eager"></div><div class="row"><div><h3>Колумбия Уила</h3><p>Карамель, вишня, какао</p></div><span class="chip">1 090 ₽ / 250 г</span></div></div><div class="card2"><div class="im"><img src="https://images.unsplash.com/photo-1783926014847-748a8074eb38?auto=format&fit=crop&q=80&w=1000&h=750" alt="" loading="eager"></div><div class="row"><div><h3>Бразилия Серрадо</h3><p>Орех, шоколад, мягкость</p></div><span class="chip">890 ₽ / 250 г</span></div></div><div class="card2"><div class="im"><img src="https://images.unsplash.com/photo-1777383505116-4c736a35ad38?auto=format&fit=crop&q=80&w=1000&h=750" alt="" loading="eager"></div><div class="row"><div><h3>Эспрессо-смесь</h3><p>Для кофемашины и молока</p></div><span class="chip">990 ₽ / 250 г</span></div></div></div></div></section>
+<section><div class="wrap about"><div class="im"><img src="https://images.unsplash.com/photo-1607681034540-2c46cc71896d?auto=format&fit=crop&q=80&w=1200&h=1400" alt="" loading="eager"></div><div><div class="eyebrow">О нас</div><h2>Обжариваем руками, а не по кнопке</h2><p class="lead">Наш обжарщик — Q-грейдер с сертификатом SCA. Каждую партию пробуем на каппинге, прежде чем отправить вам.</p><div class="nums"><div><b>2015</b><span>с этого года</span></div><div><b>18 т</b><span>кофе в год</span></div><div><b>140</b><span>кофеен-партнёров</span></div></div></div></div></section>
+<section class="dark"><div class="wrap"><div class="head"><h2>Путь зерна</h2></div><div class="steps"><div><i>01</i><h3>Ферма</h3><p>Выбираем лоты на месте.</p></div><div><i>02</i><h3>Обжарка</h3><p>Профиль под каждое зерно.</p></div><div><i>03</i><h3>Каппинг</h3><p>Дегустация каждой партии.</p></div><div><i>04</i><h3>Доставка</h3><p>За 48 часов после обжарки.</p></div></div></div></section>
+<section><div class="wrap"><div class="head"><div><div class="eyebrow">Галерея</div><h2>Атмосфера</h2></div></div><div class="gal"><div><img src="https://images.unsplash.com/photo-1609050471053-8636409f9f5b?auto=format&fit=crop&q=80&w=1200" alt="" loading="eager"></div><div><img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&q=80&w=1200" alt="" loading="eager"></div><div><img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&q=80&w=1200" alt="" loading="eager"></div><div><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&q=80&w=1200" alt="" loading="eager"></div></div></div></section>
+<section class="alt"><div class="wrap"><div class="head"><div><div class="eyebrow">Отзывы</div><h2>Что говорят клиенты</h2></div></div><div class="revs"><div class="rev"><div><div class="st">★★★★★</div><q>Перешли на эспрессо-смесь — гости заметили разницу в первую неделю.</q></div><div><b>Кофейня «Утро»</b><span>партнёр с 2021</span></div></div><div class="rev"><div><div class="st">★★★★★</div><q>Каждый месяц новая страна, а Эфиопия — любовь навсегда.</q></div><div><b>Сергей</b><span>подписка</span></div></div><div class="rev"><div><div class="st">★★★★★</div><q>Помолот идеально под мою гейзерную кофеварку.</q></div><div><b>Ольга</b><span>домашний бариста</span></div></div></div></div></section>
+<section><div class="wrap faq"><div><div class="eyebrow">FAQ</div><h2>Частые вопросы</h2><p class="muted">Не нашли ответ? Напишите нам, ответим за 15 минут.</p></div><div><div class="q open"><h3>Как хранить кофе?</h3><p>В клапанной упаковке, в тёмном месте.</p></div><div class="q"><h3>Есть подписка?</h3><p>Да, 2 пачки в месяц со скидкой 10%.</p></div><div class="q"><h3>Работаете с кофейнями?</h3><p>Да, оптовые цены от 5 кг.</p></div><div class="q"><h3>Как доставляете?</h3><p>СДЭК и курьером по Москве.</p></div></div></div></section>
+<div class="cta"><div class="bg"><img src="https://images.unsplash.com/photo-1773118360501-00f979fd9322?auto=format&fit=crop&q=80&w=2200" alt="" loading="eager"></div><div class="wrap"><div><h2>Подберём кофе под ваш вкус</h2><p>Расскажите, как вы готовите кофе — пришлём персональную подборку.</p></div>
+<form onsubmit="return false"><b>Оставить заявку</b><input placeholder="Ваше имя"><input placeholder="+7 (___) ___-__-__"><button class="btn">Отправить</button><small>Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности</small></form></div></div>
+<footer><div class="wrap"><div class="top"><div><div class="logo">Зерно &amp; Огонь</div><div>Москва, Новослободская ул., 4</div><div>+7 (900) 840-84-84</div></div><nav><a>Кофе</a><a>Подписка</a><a>Опт</a><a>О нас</a></nav></div>
+<div class="bot"><span>© 2026 Зерно &amp; Огонь</span><span>Концепт-проект</span></div></div></footer>
+<script>document.querySelectorAll('.q').forEach(q=>q.onclick=()=>q.classList.toggle('open'))</script>
+</body></html>
